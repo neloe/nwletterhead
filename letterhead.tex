@@ -10,13 +10,16 @@
 
 
 \begin{document}
-	\newgeometry{left=1.875in}
-	\afterpage{\aftergroup\restoregeometry}
-	\noindent\hspace*{-1.875in}\fbox{\begin{minipage}{1.875in}
-			\begin{tikzpicture}
+	
+	\newgeometry{left=1.875in,marginparwidth=1.875in}
+	\reversemarginpar
+	\marginpar{\fbox{%\begin{minipage}{1.875in}
+			\begin{tikzpicture}[every node/.style={inner sep=0,outer sep=0}]
 				\node	{\fbox{\includegraphics[width=1.25in]{nwlogo}}};
-				\end{tikzpicture}
-		\end{minipage}}
+			\end{tikzpicture}
+			%\end{minipage}
+	}}
+	\afterpage{\aftergroup\restoregeometry}
 		
 	
 	\lipsum[1-10]
