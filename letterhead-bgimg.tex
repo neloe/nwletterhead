@@ -1,0 +1,19 @@
+\documentclass[letterpaper]{article}
+\usepackage[margin=1in, left=1.25in, right=1.25in]{geometry}
+\usepackage{afterpage}
+\usepackage{lipsum}
+\usepackage[pages=some]{background}
+\backgroundsetup{
+	scale=1,
+	angle=0,
+	opacity=1.0,
+	contents={%
+		\includegraphics[width=\paperwidth,height=\paperheight]{backgroundpicture.png}
+	}%
+}
+\begin{document}
+	\newgeometry{top=1in,bottom=1in,right=1.25in,left=1.875in,marginparwidth=1.625in}
+	\BgThispage
+	\afterpage{\aftergroup\restoregeometry}
+	\lipsum[1-10]
+\end{document}
