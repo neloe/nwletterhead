@@ -1,5 +1,5 @@
 \documentclass{article}
-\usepackage[margin=1in, right=1.25in,letterpaper,showframe]{geometry}
+\usepackage[margin=1in, right=1.25in, left=1.25in,letterpaper]{geometry}
 \usepackage{lipsum}
 \usepackage{afterpage}
 \usepackage{fontspec}
@@ -15,32 +15,29 @@
 \begin{document}
 	\newgeometry{top=1in,bottom=1in,right=1.25in,left=1.875in,marginparwidth=1.625in}
 	\reversemarginpar
-	\marginpar{\vspace*{-1in}\fbox{%\begin{minipage}{1.875in}
-			%\setmainfont{Jost}
-			
-			\begin{tikzpicture}[every node/.style={inner sep=0,outer sep=0},x=1in,y=1in]
+	\marginpar{\vspace*{-.70875in}\hspace*{.15625in}\begin{tikzpicture}[every node/.style={inner sep=0,outer sep=0},x=1in,y=1in]
 				\setmainfont{Jost-600-Semi.ttf}
-				\node at (0,0) (logo)	[anchor=north west] {\fbox{\includegraphics[width=1.25in]{nwlogo}}};
-				\fontsize{12}{14}\selectfont
-					\node at (.125,-1.625) [anchor=north west,align=left,text=bcgreen] (unit){School of\\Computer\\Science and\\Information \\Systems};
+				\node at (.1875,0) (logo)	[anchor=north west] {\includegraphics[width=1.24in]{nwlogo}};
+				\fontsize{12}{13}\selectfont
+					\node at (.25,-1.734375) [anchor=north west,align=left,text=bcgreen] (unit){School of\\Computer\\Science and\\Information \\Systems};
 				\setmainfont{Jost-300-Light.ttf}
-				\fontsize{8}{12}\selectfont
-				\node at (.125, -2.625) (addr) [anchor = north west, align=left]{2050 Colden Hall\\660.562.1600 office\\660.562.1963 fax};
+				\fontsize{7}{12}\selectfont
+				\node at (.25, -2.75) (addr) [anchor = north west, align=left]{2050 Colden Hall\\660.562.1600 office\\660.562.1963 fax};
 				
-				\draw[bcgreen, line width=1pt] (1.4375,-1.625) -- (1.4375,-10);
-				\draw[bcgreen, line width=1pt](0, -4.5) -- (1.25,-4.5);
+				\draw[bcgreen,inner sep=0pt, outer sep=0pt] (1.5,-1.734375) -- (1.5,-10.125);
+				\draw[bcgreen](.1640625, -4.5) -- (1.2890625,-4.5);
 				\setmainfont{Jost-300-Light.ttf}
 				\fontsize{11}{11}\selectfont
-				\node at (0, -4.625) (motto) [anchor = north west, align=center,text=bcgreen]{Northwest\\focuses on\\student success--\\every student,\\every day.};
-				\draw[bcgreen, line width=1pt](0, -5.5) -- (1.25,-5.5);
+				\node at (0.71875, -4.625) (motto) [anchor = north, align=center,text=bcgreen]{Northwest\\focuses on\\student success--\\every student,\\every day.};
+				\draw[bcgreen](.1640625, -5.5) -- (1.2890625,-5.5);
 				
 				\setmainfont{Jost-300-Light.ttf}
-				\fontsize{8}{12}\selectfont
-				\node at (.125, -9.25) (uniaddr) [anchor = north west, align=left]{800 University Drive\\Maryville, MO 64468-6001\\www.nwmissouri.edu};
+				\fontsize{7}{12}\selectfont
+				\node at (.25, -9.5) (uniaddr) [anchor = north west, align=left]{800 University Drive\\Maryville, MO 64468-6001\\www.nwmissouri.edu};
 				
 			\end{tikzpicture}
 			%\end{minipage}
-	}}
+	}
 	\afterpage{\aftergroup\restoregeometry}
 		
 	
